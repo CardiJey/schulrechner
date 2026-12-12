@@ -30,6 +30,16 @@
             "key_rparen":"key_uservar_X",
             "key_SD":"key_uservar_Y",
             "key_M_plus":"key_uservar_M"
+        },"rcl":{
+            "key_neg":"key_uservar_A",
+            "key_deg":"key_uservar_B",
+            "key_hyp":"key_uservar_C",
+            "key_sin":"key_uservar_D",
+            "key_cos":"key_uservar_E",
+            "key_tan":"key_uservar_F",
+            "key_rparen":"key_uservar_X",
+            "key_SD":"key_uservar_Y",
+            "key_M_plus":"key_uservar_M"
         },"STO":{
             "key_neg":"key_STO_A",
             "key_deg":"key_STO_B",

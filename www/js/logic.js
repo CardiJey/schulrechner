@@ -786,7 +786,8 @@ class InputHandler{
         this.modes = {
             "shift": false,
             "alpha": false,
-            "STO": false
+            "STO": false,
+            "rcl": false
         }
         this.mode_maps = global_logic_vars.mode_maps
     }
@@ -1247,6 +1248,11 @@ class EquationInputHandler extends InputHandler{
                 if(this.mode_maps["STO"][input_code]){
                     this.input_code_history.push(this.mode_maps["STO"][input_code]);
                 }
+            }else if(this.modes["rcl"]){
+                this.toggle_mode("none")
+                if(this.mode_maps["rcl"][input_code]){
+                    this.input_code_history.push(this.mode_maps["rcl"][input_code]);
+                }
             }else{
                 this.input_code_history.push(input_code);
             }
@@ -1344,6 +1350,10 @@ class EquationInputHandler extends InputHandler{
                         )
                     }
                 break;
+
+                case "key_rcl":
+                    this.toggle_mode("rcl")
+                break;
             }
         }
         this.global_logic_vars.active_input_handler.update_display(true);
@@ -1361,6 +1371,12 @@ class EquationInputHandler extends InputHandler{
 
             if(show_cursor){
                 this.ui.scroll_element(this.math_input_element)
+            }
+            console.log(input_string)
+            if(input_string === "\u00A0" || input_string === "<span class='cursor'>\uE000</span>\u00A0"){
+                this.global_logic_vars.active_input_handler = this.parent_handler
+                this.parent_handler.equations.pop(1)
+                this.parent_handler.display_equation_index = this.parent_handler.equations.length - 1
             }
         }
     }
@@ -2041,6 +2057,7 @@ class EquationSelectInputHandler extends InputHandler{
     handle(input_code) {
 
         let mapped_input_code = input_code
+        let used_rcl = false
 
         if(this.modes["shift"]){
             this.toggle_mode("none")
@@ -2056,6 +2073,12 @@ class EquationSelectInputHandler extends InputHandler{
             this.toggle_mode("none")
             if(this.mode_maps["STO"][input_code]){
                 mapped_input_code = this.mode_maps["STO"][input_code];
+            }
+        }else if(this.modes["rcl"]){
+            this.toggle_mode("none")
+            if(this.mode_maps["rcl"][input_code]){
+                mapped_input_code = this.mode_maps["rcl"][input_code];
+                used_rcl = true
             }
         }
         
@@ -2142,6 +2165,10 @@ class EquationSelectInputHandler extends InputHandler{
                 this.toggle_mode("STO")
                 break;
 
+            case "key_rcl":
+                this.toggle_mode("rcl")
+                break;
+
             default:
                 this.add_empty_equation()
                 this.display_equation_index = this.equations.length - 1
@@ -2158,7 +2185,12 @@ class EquationSelectInputHandler extends InputHandler{
                 ){
                     this.global_logic_vars.active_input_handler.handle("key_Ans")
                 }
-                this.global_logic_vars.active_input_handler.handle(mapped_input_code)
+                if(used_rcl){
+                    this.global_logic_vars.active_input_handler.handle(mapped_input_code)
+                    this.global_logic_vars.active_input_handler.handle("key_equals")
+                }else{
+                    this.global_logic_vars.active_input_handler.handle(mapped_input_code)
+                }
                 this.global_logic_vars.active_input_handler.update_position();
             break;
         }
