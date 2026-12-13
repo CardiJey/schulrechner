@@ -2102,15 +2102,6 @@ class EquationSelectInputHandler extends InputHandler{
         }
         
         switch(mapped_input_code){
-            case "key_equals":
-                this.add_empty_equation()
-                this.equations[this.equations.length - 1].input_code_history = this.equations[this.display_equation_index].input_code_history
-                this.display_equation_index = this.equations.length - 1
-                this.global_logic_vars.active_input_handler = this.equations[this.display_equation_index]
-                this.global_logic_vars.active_input_handler.update_display()
-                this.global_logic_vars.active_input_handler.update_position();
-            break;
-
             case "key_dir0":
                 this.add_empty_equation()
                 this.equations[this.equations.length - 1].input_code_history = this.equations[this.display_equation_index].input_code_history.slice(0, -1)
@@ -2190,9 +2181,16 @@ class EquationSelectInputHandler extends InputHandler{
 
             default:
                 this.add_empty_equation()
+                if(
+                    [
+                        "key_equals",
+                        "key_calc"
+                    ].includes(mapped_input_code)
+                ){
+                    this.equations[this.equations.length - 1].input_code_history = this.equations[this.display_equation_index].input_code_history.slice(0, -1)
+                }
                 this.display_equation_index = this.equations.length - 1
                 this.global_logic_vars.active_input_handler = this.equations[this.display_equation_index]
-
                 if(
                     [
                         "key_plus",
