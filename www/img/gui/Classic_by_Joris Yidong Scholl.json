@@ -18,7 +18,8 @@
             "key_mode":"key_setup",
             "key_eng": "key_back",
             "key_ac": "key_off",
-            "key_lparen": "key_perc"
+            "key_lparen": "key_perc",
+            "key_log": "key_antilog"
         },"alpha":{
             "key_pow10":"key_e",
             "key_neg":"key_uservar_A",

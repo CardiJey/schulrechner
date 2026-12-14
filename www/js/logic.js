@@ -412,6 +412,16 @@ class Pow_Element extends Math_Element{
     }
 }
 
+class Antilog_Element extends Math_Element{
+    constructor(left){
+        super("container_operation",left,"<span class='pow10'>⒑</span><span class='pow_top'>","(10^([")
+        
+        this.children = [
+            new Container_Element(this,"</span>","][1]))",this,true)
+        ]
+    }
+}
+
 class Logx_Element extends Math_Element{
     constructor(left){
         super("container_operation",left,"log<span class='logn_bottom'>","(1/log([")
@@ -1856,6 +1866,11 @@ class EquationInputHandler extends InputHandler{
                     cursor_element = new_elements[0].children[0]
                     break;
 
+                case "key_antilog":
+                    new_elements.push(new Antilog_Element(cursor_element))
+                    cursor_element = new_elements[0]
+                    break;
+
                 case "key_pow2":
                 case "key_pow3":
                     var exponent = input_code.substring(7)
@@ -2036,7 +2051,7 @@ class EquationSelectInputHandler extends InputHandler{
     constructor(display_input_element, math_input_element, display_output_element, math_output_element, global_logic_vars, ui, userLang) {
         super(display_input_element, math_input_element, display_output_element, math_output_element, global_logic_vars, ui, userLang)
         this.equations = []
-        this.add_empty_equation()
+        //this.add_empty_equation()
         this.display_equation_index = 0
         this.max_equations = 15
         this.ans_value = 0
@@ -2048,7 +2063,7 @@ class EquationSelectInputHandler extends InputHandler{
         }
 
 
-        this.global_logic_vars.active_input_handler = this.equations[this.display_equation_index]
+        this.global_logic_vars.active_input_handler = this//.equations[this.display_equation_index]
     }
 
     add_empty_equation(){
