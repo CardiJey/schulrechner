@@ -103,8 +103,8 @@ function eval_input_history(input_history,userLang,prefer_decimals=false,calc_mo
     }
 
     return [
-        global_logic_vars.active_input_handler.math_input_element.innerHTML,
-        global_logic_vars.active_input_handler.math_output_element.innerHTML
+        String(global_logic_vars.active_input_handler.math_input_element.innerHTML),
+        String(global_logic_vars.active_input_handler.math_output_element.innerHTML)
     ]
 }
 
