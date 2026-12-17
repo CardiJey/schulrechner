@@ -1994,8 +1994,13 @@ class EquationInputHandler extends InputHandler{
                     this_X_value = this.global_logic_vars.active_input_handler.parent_handler.user_var.X
                 }
 
+                const parenthesis_open_count = (this_output_string.match(/\(/g) || []).length
+                const parenthesis_close_count = (this_output_string.match(/\)/g) || []).length
+                const missing_count = Math.max(parenthesis_open_count - parenthesis_close_count, 0)
+                const missing_parenthesis = ")".repeat(missing_count)
+
                 this_result = this.global_logic_vars.math_engine.evaluate(
-                    this_output_string,
+                    this_output_string + missing_parenthesis,
                     {X:this_X_value}
                 )
                 if(
