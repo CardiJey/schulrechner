@@ -1,3 +1,38 @@
+- 1.15.2
+- updated Versioncode
+- Merge pull request #198 from CardiJey/autofill-paranth
+- Feature: Added parenthesis auto close
+- Merge pull request #193 from CardiJey/renovate/actions-setup-node-7.x
+- Merge pull request #192 from CardiJey/renovate/actions-setup-java-6.x
+- Update actions/setup-node action to v7
+- Update actions/setup-java action to v6
+- Merge pull request #194 from CardiJey/renovate/electron-45.x
+- Merge pull request #196 from CardiJey/renovate/jsdom-31.x
+- Merge pull request #197 from CardiJey/renovate/node-26.x
+- Update dependency node to v26
+- Update dependency jsdom to v31
+- Update dependency electron to v45
+- Update actions/checkout action to v7 (#191)
+- Update dependency mathjs to v15.3.0 (#190)
+- Update dependency mathjs to v15.3.0 (#189)
+- Update dependency electron-builder to v26.18.0 (#188)
+- Update dependency electron to v42.11.18 (#187)
+- Merge pull request #185 from CardiJey/renovate/cordova-plugin-inappbrowser-digest
+- Merge pull request #186 from CardiJey/renovate/dompurify-3.x-lockfile
+- Update dependency dompurify to v3.5.1
+- Update cordova-plugin-inappbrowser digest to 36eba98
+- Merge pull request #184 from CardiJey/add-antilog
+- added test for antilog
+- Feature: Added Antilog Button
+- toggled antilog visible
+- Merge pull request #183 from CardiJey/add-rcl-and-calc-buttons
+- Fxied test failing because of type mismatch
+- added calc tests
+- Made it so that calc can be used from equation select
+- Feature: Added CALC Button functionality
+- toggled calc visible
+- Feature: Added RCL Button
+- toggled rcl visible
 - 1.15.1
 - updated versioncode
 - Feature: Store Variable now also works with ANS of last equation

@@ -847,7 +847,7 @@
        id="path1154" />
     <g
        id="g1444"
-       style="display:none">
+       style="display:inline">
       <path
          style="opacity:1;fill:none;stroke:#fcfcfc;stroke-width:9.951;stroke-linecap:round"
          d="m 459.54651,2357.1078 c -11.11582,-2.4597 -39.52648,-11.5624 -40.21849,24.7124 -0.69202,36.2749 37.92293,25.6739 37.92293,25.6739"
@@ -1852,7 +1852,7 @@
     </g>
     <g
        id="g2098"
-       style="display:none"
+       style="display:inline"
        transform="translate(0,-4)">
       <path
          style="opacity:1;fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:12.416;stroke-linecap:round;stroke-dasharray:none"
@@ -2305,7 +2305,7 @@
     </g>
     <g
        id="g1852"
-       style="display:none">
+       style="display:inline">
       <path
          style="opacity:1;fill:none;stroke:#df9300;stroke-width:6.96945;stroke-linecap:square;stroke-linejoin:round"
          d="m 1634.8191,2514.6385 16.512,-11.7418 -1.4677,46.2335"
@@ -2761,7 +2761,7 @@
          id="path3738-8" />
     </g>
     <g
-       id="indicator_RCL"
+       id="indicator_rcl"
        style="display:inline;stroke:#3f4266"
        transform="matrix(0.66563381,0,0,0.77385261,404.04691,-1707.4388)">
       <path
