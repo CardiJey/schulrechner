@@ -1,0 +1,6 @@
+Feature: Automatische Ergänzung von fehlenden Klammern
+Feature: Antilog Knopf hinzugefügt
+Feature: CALC Knopf hinzugefügt
+Feature: RCL Knopf hinzugefügt
+Feature: Variablen speichern funktioniert nun auch mit ANS
+Tweak: Updated Dependencies
