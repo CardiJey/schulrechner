@@ -1,0 +1,26 @@
+[
+  {
+    "userLang": "en-US",
+    "name": "sin 400 gon is 0",
+    "input_history": ["key_sin", "key_4", "key_0", "key_0", "key_rparen", "key_equals"],
+    "rendered_input": "sin(400) ",
+    "rendered_output": "0",
+    "angle_mode": "Gra"
+  },
+  {
+    "userLang": "en-US",
+    "name": "sin 360 deg is 0",
+    "input_history": ["key_sin", "key_3", "key_6", "key_0", "key_rparen", "key_equals"],
+    "rendered_input": "sin(360) ",
+    "rendered_output": "0",
+    "angle_mode": "Deg"
+  },
+  {
+    "userLang": "en-US",
+    "name": "cos 100 gon is 0",
+    "input_history": ["key_cos", "key_1", "key_0", "key_0", "key_rparen", "key_equals"],
+    "rendered_input": "cos(100) ",
+    "rendered_output": "0",
+    "angle_mode": "Gra"
+  }
+]
