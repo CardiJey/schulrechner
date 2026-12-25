@@ -12,25 +12,43 @@ function sortComplexNumber (a, b) {
     }
 }
 
+function normalize_trig_angle(input, full_turn){
+    if(typeof input == "number"){
+        input = input % full_turn
+        if(input < 0){
+            input += full_turn
+        }
+    }
+    return input
+}
+
+function round_trig_result(math_engine, result){
+    result = math_engine.round(result,15)
+    if(Object.is(result,-0)){
+        return 0
+    }
+    return result
+}
+
 function import_custom_math(math_engine){
     math_engine.import({
         sind: function(input){
-            return math_engine.round(math_engine.sin(math_engine.pi/180*input),15)
+            return round_trig_result(math_engine, math_engine.sin(math_engine.pi/180*normalize_trig_angle(input,360)))
         },
         cosd: function(input){
-            return math_engine.round(math_engine.cos(math_engine.pi/180*input),15)
+            return round_trig_result(math_engine, math_engine.cos(math_engine.pi/180*normalize_trig_angle(input,360)))
         },
         tand: function(input){
-            return math_engine.round(math_engine.tan(math_engine.pi/180*input),15)
+            return round_trig_result(math_engine, math_engine.tan(math_engine.pi/180*normalize_trig_angle(input,360)))
         },
         sing: function(input){
-            return math_engine.round(math_engine.sin(math_engine.pi/200*input),15)
+            return round_trig_result(math_engine, math_engine.sin(math_engine.pi/200*normalize_trig_angle(input,400)))
         },
         cosg: function(input){
-            return math_engine.round(math_engine.cos(math_engine.pi/200*input),15)
+            return round_trig_result(math_engine, math_engine.cos(math_engine.pi/200*normalize_trig_angle(input,400)))
         },
         tang: function(input){
-            return math_engine.round(math_engine.tan(math_engine.pi/200*input),15)
+            return round_trig_result(math_engine, math_engine.tan(math_engine.pi/200*normalize_trig_angle(input,400)))
         },
         nthRootComplex: function(n,input){
             let roots = math_engine.nthRoots(input,n)
