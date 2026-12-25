@@ -1,3 +1,6 @@
+- 1.16.0
+- updated versioncode
+- Ran manual tests
 - 1.15.3
 - updated versionCode
 - Fixed changelog language and added flatpak changelog

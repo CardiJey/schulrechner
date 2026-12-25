@@ -1,0 +1,6 @@
+Feature: Added parenthesis auto close
+Feature: Added Antilog Button
+Feature: Added CALC Button functionality
+Feature: Added RCL Button
+Feature: Store Variable now also works with ANS of last equation
+Tweak: Updated Dependencies
