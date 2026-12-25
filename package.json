@@ -2,7 +2,7 @@
   "name": "schulrechner",
   "displayName": "Schulrechner",
   "version": "1.15.3",
-  "versionCode": 11503,
+  "versionCode": 11600,
   "description": "The calculator you know from school",
   "main": "main.js",
   "scripts": {
