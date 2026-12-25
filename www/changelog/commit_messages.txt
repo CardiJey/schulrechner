@@ -1,3 +1,10 @@
+- 1.15.3
+- updated versionCode
+- Fixed changelog language and added flatpak changelog
+- Added placeholder href to download-anchor-elem
+- Added changelog
+- Update dependency dompurify to v3.5.2 (#200)
+- Update dependency electron to v45.8.2 (#199)
 - 1.15.2
 - updated Versioncode
 - Merge pull request #198 from CardiJey/autofill-paranth
