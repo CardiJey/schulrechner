@@ -57,6 +57,18 @@
   </developer>
   <content_rating type="oars-1.0"></content_rating>
   <releases>
+    <release version="1.16.0" date="2026-12-25">
+      <description>
+        <ul>
+          <li>Feature: Added parenthesis auto close</li>
+          <li>Feature: Added Antilog Button</li>
+          <li>Feature: Added CALC Button functionality</li>
+          <li>Feature: Added RCL Button</li>
+          <li>Feature: Store Variable now also works with ANS of last equation</li>
+          <li>Tweak: Updated Dependencies</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.15.0" date="2026-06-05">
       <description>
         <ul>

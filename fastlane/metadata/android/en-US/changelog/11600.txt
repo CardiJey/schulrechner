@@ -1,6 +1,6 @@
-Feature: Automatische Ergänzung von fehlenden Klammern
-Feature: Antilog Knopf hinzugefügt
-Feature: CALC Knopf hinzugefügt
-Feature: RCL Knopf hinzugefügt
-Feature: Variablen speichern funktioniert nun auch mit ANS
+Feature: Added parenthesis auto close
+Feature: Added Antilog Button
+Feature: Added CALC Button functionality
+Feature: Added RCL Button
+Feature: Store Variable now also works with ANS of last equation
 Tweak: Updated Dependencies
